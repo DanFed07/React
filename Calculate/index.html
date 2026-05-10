@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КАЛЬКУЛЯТОР</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="logo.svg" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="#">
+                    <img src="logo.svg" alt="Логотип" class="icon">
+                    КАЛЬКУЛЯТОР
+                </a>
+            </div>
+        </div>
+    </header>
+    <div class="block">
+        <table>
+            <tr>
+                <td colspan="4"><input type="text" id="display"></td>
+            </tr>
+            <tr>
+                <td><button class="block_c" id="clear">C</button></td>
+                <td><button class="block_one" id="delete">DEL</button></td>
+                <td><button class="block_one">%</button></td>
+                <td><button class="block_three">÷</button></td>
+            </tr>
+            <tr>
+                <td><button class="block_two">7</button></td>
+                <td><button class="block_two">8</button></td>
+                <td><button class="block_two">9</button></td>
+                <td><button class="block_three">×</button></td>
+            </tr>
+            <tr>
+                <td><button class="block_two">4</button></td>
+                <td><button class="block_two">5</button></td>
+                <td><button class="block_two">6</button></td>
+                <td><button class="block_three">-</button></td>
+            </tr>
+            <tr>
+                <td><button class="block_two">1</button></td>
+                <td><button class="block_two">2</button></td>
+                <td><button class="block_two">3</button></td>
+                <td><button class="block_three">+</button></td>
+            </tr>
+            <tr>
+                <td colspan="2"><button class="block_two">0</button></td>
+                <td><button class="block_two">,</button></td>
+                <td><button class="block_e" id="equally">=</button></td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="history">
+        <h3>История вычислений</h3>
+        <button class="clearhis" id="clearhis">Очистить историю</button>
+        <ul class="listhis" id="listhis"></ul>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js" 
+        integrity="sha256-eKhayi8LEQwp4NKxN+CfCh+3qOVUtJn3QNZ0TciWLP4="
+        crossorigin="anonymous">
+    </script>
+    <script src="scripts.js"></script>
+</body>
+
+</html>
